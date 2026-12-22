@@ -49,9 +49,10 @@ To get a local copy up and running follow these steps.
 
 ## Deployment
 
-The app is a static build served by a Cloudflare Worker, configured in `wrangler.jsonc`. Workers Builds deploys `main` to production and every other branch as a preview at `<branch>.zium.app`. That makes the `dev` branch <https://dev.zium.app>.
+The app is a static build served by a Cloudflare Worker, configured in `wrangler.jsonc`. Workers Builds deploys `main` to <https://www.zium.app> and every other branch as a preview at `<branch>.zium.app`. That makes the `dev` branch <https://dev.zium.app>.
 
 * `public/_headers` sets the cache rules.
+* `zium.app` redirects to `www.zium.app` through a redirect rule in the Cloudflare dashboard.
 * `worker/index.ts` runs only when no static file matches. It returns 404 for missing images and assets, and the app for everything else.
 
 To run the production build locally:

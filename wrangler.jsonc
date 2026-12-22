@@ -7,6 +7,10 @@
   "workers_dev": true,
   "preview_urls": true,
   "routes": [
+    {
+      "pattern": "www.zium.app",
+      "custom_domain": true
+    },
     // Serves previews at <branch>.zium.app, so the dev branch is dev.zium.app
     {
       "pattern": "zium.app",
