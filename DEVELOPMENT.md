@@ -4,7 +4,7 @@ To get a local copy up and running follow these steps.
 
 ## Prerequisites
 
-* [Node.js 20.19+](https://nodejs.org/en/download)
+* [Node.js 22.19+](https://nodejs.org/en/download)
 * [Yarn](https://yarnpkg.com/getting-started/install)
 
 ## Installation
@@ -46,3 +46,16 @@ To get a local copy up and running follow these steps.
 
 > Domains that the **dev** extension considers the app to be in is: `localhost`, `*.zium.app`, `*.vercel.app`\
 > Domains that the **production** (the one in Chrome store) extension considers the app to be in is: `*.zium.app`
+
+## Deployment
+
+The app is a static build served by a Cloudflare Worker, configured in `wrangler.jsonc`. Workers Builds deploys `main` to production and every other branch as a preview.
+
+* `public/_headers` sets the cache rules.
+* `worker/index.ts` runs only when no static file matches. It returns 404 for missing images and assets, and the app for everything else.
+
+To run the production build locally:
+```sh
+yarn build
+yarn wrangler dev
+```

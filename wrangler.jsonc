@@ -1,0 +1,16 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "zium",
+  "account_id": "e175ec01b51e58e2a0d631065c78ba55",
+  "main": "./worker/index.ts",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  // Branches other than main deploy as previews. They don't inherit production settings, and need none.
+  "previews": {}
+}

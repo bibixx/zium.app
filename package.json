@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "yarn tsc && yarn lint && vite build",
     "preview": "vite preview",
-    "lint:ts": "eslint src/**/*.{ts,tsx}",
+    "lint:ts": "eslint src/**/*.{ts,tsx} worker/*.ts",
     "lint:css:stylelint": "stylelint src/**/*.scss",
     "lint:css:prettier": "prettier -c src/**/*.scss",
     "lint:css": "yarn lint:css:stylelint && yarn lint:css:prettier",
@@ -79,7 +79,8 @@
     "typescript": "^5.9.2",
     "typescript-plugin-css-modules": "^5.2.0",
     "vite": "^7.1.3",
-    "vite-plugin-svgr": "^4.3.0"
+    "vite-plugin-svgr": "^4.3.0",
+    "wrangler": "^4.177.0"
   },
   "packageManager": "yarn@3.5.0",
   "resolutions": {

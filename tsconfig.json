@@ -33,6 +33,6 @@
     "noEmit": true,
     "jsx": "react-jsx"
   },
-  "include": ["src", "api"],
+  "include": ["src", "worker"],
   "references": [{ "path": "./tsconfig.node.json" }]
 }

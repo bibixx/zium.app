@@ -21,7 +21,7 @@ Live: https://zium.app. Repo: https://github.com/bibixx/zium.app. Figma: https:/
 
 ## Stack
 
-React 18, strict TypeScript, Vite with SWC, Yarn (node-modules linker). Zustand and React Context for state, Zod for runtime validation, SCSS Modules with design tokens, Shaka Player with Widevine, PostHog, Heroicons, deployed on Vercel. Versions are in `package.json`.
+React 18, strict TypeScript, Vite with SWC, Yarn (node-modules linker). Zustand and React Context for state, Zod for runtime validation, SCSS Modules with design tokens, Shaka Player with Widevine, PostHog, Heroicons, deployed on Cloudflare Workers ([DEVELOPMENT.md](DEVELOPMENT.md#deployment)). Versions are in `package.json`.
 
 ## Commands
 
