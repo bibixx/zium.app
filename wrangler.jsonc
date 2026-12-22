@@ -6,6 +6,15 @@
   "compatibility_date": "2026-12-17",
   "workers_dev": true,
   "preview_urls": true,
+  "routes": [
+    // Serves previews at <branch>.zium.app, so the dev branch is dev.zium.app
+    {
+      "pattern": "zium.app",
+      "custom_domain": true,
+      "previews_enabled": true,
+      "enabled": false
+    }
+  ],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
